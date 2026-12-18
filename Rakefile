@@ -9,7 +9,6 @@ This.email    = "jeremy@copiousfreetime.org"
 This.homepage = "http://github.com/copiousfreetime/#{This.name}"
 
 This.ruby_gemspec do |spec|
-
   spec.add_runtime_dependency("launchy", "~> 2.5")
   spec.add_runtime_dependency("marcel", "~> 1.0")
   spec.add_runtime_dependency("puma", "~> 6.0")

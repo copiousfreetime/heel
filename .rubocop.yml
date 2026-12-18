@@ -1,4 +1,4 @@
-require:
+plugins:
   - rubocop-md
   - rubocop-minitest
   - rubocop-packaging
@@ -16,6 +16,7 @@ AllCops:
     - 'tmp/**/*'
     - '*.gemspec'
     - 'vendor/bundle/**/*'
+    - 'bin/*'
 
 Layout/ExtraSpacing:
   AllowBeforeTrailingComments: true
@@ -62,7 +63,7 @@ Metrics/MethodLength:
   Exclude:
     - 'spec/**/*'
     - 'lib/heel/server.rb'
-    - 'lib/heel/rackapp.rb'
+    - 'lib/heel/rack_app.rb'
 
 Metrics/ParameterLists:
   CountKeywordArgs: false
@@ -87,7 +88,7 @@ Style/TrailingCommaInArrayLiteral:
 Style/TrailingCommaInHashLiteral:
   EnforcedStyleForMultiline: consistent_comma
 
-ThreadSafety/InstanceVariableInClassMethod:
+ThreadSafety/ClassInstanceVariable:
   Enabled: false
 ThreadSafety/NewThread:
   Exclude:

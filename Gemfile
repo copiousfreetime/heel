@@ -7,8 +7,8 @@ gemspec
 group :development do
   gem "debug", "~> 1.0", require: false
   gem "rake"
-  gem "reek", require: false
   gem "rdoc", "~> 6.3", require: false
+  gem "reek", require: false
   gem "rubocop", "~> 1.63", require: false
   gem "rubocop-md", "~> 1.2", require: false
   gem "rubocop-minitest", "~> 0.35", require: false
