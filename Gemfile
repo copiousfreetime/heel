@@ -9,13 +9,13 @@ group :development do
   gem "rake"
   gem "rdoc", "~> 6.3", require: false
   gem "reek", require: false
-  gem "rubocop", "~> 1.63", require: false
-  gem "rubocop-md", "~> 1.2", require: false
-  gem "rubocop-minitest", "~> 0.35", require: false
-  gem "rubocop-packaging", "~> 0.5", require: false
-  gem "rubocop-performance", "~> 1.21", require: false
-  gem "rubocop-rake", "~> 0.6", require: false
-  gem "rubocop-thread_safety", "~> 0.5", require: false
+  gem "rubocop", "~> 1.93", require: false
+  gem "rubocop-md", "~> 3.0", require: false
+  gem "rubocop-minitest", "~> 0.41", require: false
+  gem "rubocop-packaging", "~> 0.6", require: false
+  gem "rubocop-performance", "~> 1.27", require: false
+  gem "rubocop-rake", "~> 0.7", require: false
+  gem "rubocop-thread_safety", "~> 0.8", require: false
 end
 
 group :test do
