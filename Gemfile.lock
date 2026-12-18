@@ -63,7 +63,7 @@ GEM
     launchy (2.5.2)
       addressable (~> 2.8)
     marcel (1.0.4)
-    minitest (5.22.3)
+    minitest (5.27.0)
     minitest-focus (1.4.0)
       minitest (>= 4, < 6)
     minitest-junit (1.1.0)
@@ -147,6 +147,7 @@ PLATFORMS
   arm64-darwin-21
   arm64-darwin-22
   arm64-darwin-23
+  arm64-darwin-27
   java
   x86_64-darwin-21
   x86_64-linux
